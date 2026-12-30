@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "hecho": "2026-12-30T00:28:29Z",
+ "hecho": "2026-12-30T01:14:45Z",
  "novedades": [
   {
    "fecha": "2026-12-23",
@@ -18,9 +18,9 @@
  ],
  "eventos": [],
  "app": {
-  "version": "2.5",
+  "version": "2.6",
   "archivo": "PapuLandia.exe",
-  "sha512": "a1b1258a7516b751d7e2a20d0c5ad3b604da0a50df576d97eb373f4817b9e82282699490068401e0be73262d233beeda11137eef36a9a8ea5225e1159b721539",
-  "bytes": 5928448
+  "sha512": "1fae453a556135ae8cfd3b890ef209a64afc3fc36ad7dc3696c3d7915f0aaa8429e423d111219293f444fd7d2eb62e2ae6fed6486cec1bff2c48e309ef62df27",
+  "bytes": 5942272
  }
 }
