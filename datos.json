@@ -1,7 +1,17 @@
 {
  "formato": 1,
- "hecho": "2026-12-30T04:54:14Z",
+ "hecho": "2026-12-30T21:01:22Z",
  "novedades": [
+  {
+   "fecha": "2026-12-30",
+   "titulo": "Llegaron los juegos del spawn",
+   "texto": "Ya hay tres juegos nuevos en el spawn. No hace falta llevar nada, solo tu caña si vas a pescar.\n# Cancha de fut\nEmpuja el balón caminando o patéalo con un clic; si vas corriendo sale más fuerte. Para jugar un partido, entren dos o más a la cancha y toquen la campana: los equipos se arman solos. Gana quien llegue a 5 goles o vaya ganando a los 5 minutos. Si estás solo, puedes practicar.\n# Tiro al blanco\nToca el tablero y te presto un arco y 10 flechas. Tienes un minuto para tirarlas. Entre más al centro, más puntos, y el blanco del fondo vale el triple.\n# Concurso de pesca\nPesca en el lago sur del spawn. Cada pescado sale con su medida y el tablero enseña los tres más grandes de la semana. El pescado te lo quedas.\n# Premios\nCada lunes, el mejor del tiro y quien sacó el pescado más grande ganan $100 cada uno, directo al monedero.\n# Cómo llegar\nEscribe /menu, entra a Lugares y luego a Juegos del spawn. También salen en /warps.",
+   "fotos": [
+    "juego-cancha.png",
+    "juego-tiro.png",
+    "juego-pesca.png"
+   ]
+  },
   {
    "fecha": "2026-12-29",
    "titulo": "PapuLandia 2.0",
