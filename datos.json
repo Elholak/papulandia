@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "hecho": "2026-12-30T04:12:11Z",
+ "hecho": "2026-12-30T04:19:19Z",
  "novedades": [
   {
    "fecha": "2026-12-29",
@@ -14,19 +14,6 @@
     "casino-dentro.png",
     "torre-fuera.png",
     "concierto.png"
-   ]
-  },
-  {
-   "fecha": "2026-12-23",
-   "titulo": "PapuLandia 1.1: escenario, misiones, Tianguis y Navidad",
-   "texto": "# Escenario nuevo\nSal por la puerta sur del spawn y camina 10 bloques: ahí está el escenario grande, con luces, pantallas y lugar para el público. De noche se ve mejor.\nCoordenadas: 3562, 3870\n# La banda\nLuis en la voz, Isaac en la guitarra, Rafa en el bajo, Julián en el teclado y la segunda guitarra, y Ángel en la batería. Se mueven y tienen sus instrumentos en 3D.\nPara verlos en Java, acepta el pack de texturas al entrar. Por unos días hace falta para jugar.\n# Misiones diarias\nHabla con Chambitas, junto al tablero de récords del spawn, o usa /trigger misiones.\nHay tres misiones al día, iguales para todos: pagan $10, $15 y $25.\nSi haces las tres, ganas un extra de $15, que sube hasta $35 si no fallas ningún día.\nCambian a las 5:00 de la mañana.\n# El Tianguis\nVéndele a los demás lo que te sobre. Busca a Regatín en el spawn o usa /trigger tianguis.\nLleva en la mano lo que quieras vender, ponle precio y listo.\nTe pagan directo al monedero, aunque no estés conectado.\nPuedes tener hasta 8 ventas a la vez.\nCoordenadas: 3608, 3758\n# El dinero\nLas monedas, los billetes y el monedero ya tienen su propio dibujo. Lo que guardes en el monedero no se pierde al morir. Ábrelo con clic derecho o con /trigger monedero.\n# Objetos rediseñados\nLas coronas, los cascos, las botas, el gorro de Santa, el amuleto y todo lo de Sukuna tienen modelos 3D nuevos, con mucho más detalle.\nLas botas y el kimono también tienen dibujo propio cuando los llevas puestos.\nSe ven en Java con el pack de texturas.\n# Templo de Sukuna\nMejor iluminado, con ceniza y brasas en el camino.\nLa pelea se ve mejor: entrada, cortes, dominio y final nuevos.\nBotín con suerte: común, raro, épico o legendario. Si llevas ocho victorias sin nada bueno, la octava trae algo épico seguro.\nFragmentos malditos: te los da Sukuna cada vez que lo vences. Cámbialos en el altar de fragmentos del templo por trofeos, ropa, una cuchilla o huellas de corte.\nCoordenadas: 3442, 3914\n# Navidad: 24 y 25 de diciembre\nHaz clic en Santa, en el spawn, y te da un regalo especial, uno por persona:\n3 diamantes y 50 PapuMonedas\nEsfera de Navidad 2026, que solo sale estos dos días\n8 cohetes navideños y 4 ponches\n# Año Nuevo: 31 de diciembre\nCuenta regresiva en pantalla, con la hora del centro de México.\n12 uvas para quien esté conectado y fuegos artificiales a medianoche. Usa /spawn para verlos.\n# Y además\nDoña Mari, Don Chuy, Doña Lupe, Chambitas y Regatín estrenan aspecto.\n¿Ves algo raro o tienes una idea? Cuéntalo en sugerencias. ¡Felices fiestas!",
-   "fotos": [
-    "escenario.png",
-    "templo.png",
-    "objetos.png",
-    "tianguis.png",
-    "navidad.png",
-    "monedero.png"
    ]
   }
  ],
